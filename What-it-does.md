@@ -1,5 +1,5 @@
 # Concept
-As I am once more in need of learning a foreign language (and likely more than one), I'd like to pick the most comfortable way of doing it. 
+As I am once more in need of learning a foreign language (and likely more than one), I'd like to pick the most comfortable way of the process. 
 
 ## Core features
 During my years of learning and studying as an interpreter I've gathered some techniques I feel helpful in conquering a language. Some of them are known while others - niche and would likely be fun for myself mostly.
